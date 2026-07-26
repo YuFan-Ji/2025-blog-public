@@ -1,0 +1,8 @@
+{
+  "title": "从零构建 Web 服务器（五）：HTTP 解析器 — 状态机与分片处理",
+  "tags": ["C++", "TinyWebServer", "HTTP", "状态机", "项目实战"],
+  "date": "2026-07-09T13:30",
+  "summary": "用有限状态机实现 HTTP/1.1 请求解析器——REQUEST_LINE → HEADERS → CONTENT → DONE，支持分片到达、keep-alive、POST body。剥离了 socket 依赖，纯粹可独立测试。",
+  "hidden": false,
+  "category": "C++"
+}

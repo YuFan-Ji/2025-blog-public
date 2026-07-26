@@ -1,0 +1,8 @@
+{
+  "title": "从零构建 Web 服务器（六）：数据库连接池 — 信号量计数 + RAII 管理",
+  "tags": ["C++", "TinyWebServer", "MySQL", "连接池", "项目实战"],
+  "date": "2026-07-09T14:00",
+  "summary": "用单例 + Semaphore 信号量 + std::list 实现数据库连接池——预创建连接、阻塞申请归还、ConnGuard RAII 自动管理生命周期。新增 Semaphore::reset() 支持重复初始化。",
+  "hidden": false,
+  "category": "C++"
+}

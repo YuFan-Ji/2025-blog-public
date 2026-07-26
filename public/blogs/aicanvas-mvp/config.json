@@ -1,0 +1,16 @@
+{
+  "title": "AICanvas 实战：从零构建 AI 图片生成平台的全栈之旅",
+  "tags": [
+    "AI",
+    "ComfyUI",
+    "FastAPI",
+    "React",
+    "全栈",
+    "项目实战",
+    "Stable Diffusion"
+  ],
+  "date": "2026-07-13T18:00",
+  "summary": "深入解析 AICanvas——一个基于 ComfyUI + FastAPI + React 的 AI 图片生成平台。涵盖四层架构设计、ComfyUI WebSocket 实时通信、Celery 异步任务队列、Prompt 智能润色、Mock 开发模式等核心实现，以及当前已实现功能与未来规划的完整梳理。",
+  "hidden": false,
+  "category": "项目实战"
+}

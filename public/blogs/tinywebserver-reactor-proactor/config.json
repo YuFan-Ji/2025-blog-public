@@ -1,0 +1,8 @@
+{
+  "title": "从零构建 Web 服务器（八）：Reactor/Proactor 总装 — 事件循环、HTTP 连接与完整服务器",
+  "tags": ["C++", "TinyWebServer", "Reactor", "Proactor", "项目实战"],
+  "date": "2026-07-09T15:00",
+  "summary": "将前 7 个模块全部串联为可运行的 Web 服务器——Proactor/Reactor 双模式事件循环、HttpConn 生命周期管理、ONESHOT+定时器协作、目录穿越防护、优雅关闭。新增/修改 14 个文件。",
+  "hidden": false,
+  "category": "C++"
+}

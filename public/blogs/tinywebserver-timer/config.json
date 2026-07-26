@@ -1,0 +1,8 @@
+{
+  "title": "从零构建 Web 服务器（四）：定时器 — 升序链表与超时管理",
+  "tags": ["C++", "TinyWebServer", "定时器", "数据结构", "项目实战"],
+  "date": "2026-07-09T13:00",
+  "summary": "用升序双向链表管理客户端连接的超时——add_timer 插入、adjust_timer 延期、tick 批量清理。把函数指针 + void* 替换为 std::function + lambda 捕获。",
+  "hidden": false,
+  "category": "C++"
+}

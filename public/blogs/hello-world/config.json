@@ -1,0 +1,8 @@
+{
+  "title": "Hello World - 我的第一篇博客",
+  "tags": ["入门", "博客"],
+  "date": "2026-07-09T12:00",
+  "summary": "这是我的第一篇博客文章，使用 2025-blog 搭建的个人博客。",
+  "hidden": false,
+  "category": "开源"
+}

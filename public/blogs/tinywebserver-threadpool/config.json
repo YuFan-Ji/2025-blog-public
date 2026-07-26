@@ -1,0 +1,8 @@
+{
+  "title": "从零构建 Web 服务器（三）：线程池 — 半同步/半异步模式",
+  "tags": ["C++", "TinyWebServer", "多线程", "线程池", "项目实战"],
+  "date": "2026-07-09T12:30",
+  "summary": "在 Semaphore 和 LockGuard 的基础上，实现一个泛型线程池——std::function 类型擦除、先解锁再发信号、任务执行不放锁里、优雅关闭。每一步设计决策都有原因。",
+  "hidden": false,
+  "category": "C++"
+}

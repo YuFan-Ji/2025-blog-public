@@ -1,0 +1,8 @@
+{
+  "title": "从零构建 Web 服务器（九）：CGI 动态请求 — 路由、表单解析与 MySQL 集成",
+  "tags": ["C++", "TinyWebServer", "CGI", "MySQL", "项目实战"],
+  "date": "2026-07-10T10:00",
+  "summary": "给服务器加上动态请求能力——解析 POST 表单数据、URL 路由分发、接入模块 6 的数据库连接池实现登录注册。新增 2 个文件 + 2 个前端页面，22 项断言全部通过。",
+  "hidden": false,
+  "category": "C++"
+}

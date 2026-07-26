@@ -1,0 +1,8 @@
+{
+  "title": "从零构建 Web 服务器（七）：I/O 多路复用 — epoll 封装与跨平台抽象",
+  "tags": ["C++", "TinyWebServer", "epoll", "I/O多路复用", "项目实战"],
+  "date": "2026-07-09T14:30",
+  "summary": "用 Epoller 类封装 Linux epoll 三件套——add/mod/del/wait 统一接口，支持 LT/ET/EPOLLONESHOT 三种触发模式，Windows 下用 select 模拟。附带 set_nonblocking 和 create_listen_socket 工具函数。",
+  "hidden": false,
+  "category": "C++"
+}

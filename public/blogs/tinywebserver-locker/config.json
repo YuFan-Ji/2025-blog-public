@@ -1,0 +1,8 @@
+{
+  "title": "从零构建 Web 服务器（一）：线程同步四件套",
+  "tags": ["C++", "TinyWebServer", "多线程", "Linux", "项目实战"],
+  "date": "2026-07-09T11:30",
+  "summary": "从零实现一个 Linux C++ 轻量级 Web 服务器的第一步——封装信号量、互斥锁、RAII 锁守卫和条件变量，理解它们的内核行为和设计哲学。",
+  "hidden": false,
+  "category": "C++"
+}
